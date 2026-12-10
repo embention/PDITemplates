@@ -58,4 +58,5 @@ body:
         - label: "1. Analyze HLR impact."
         - label: "2. Review LLRs in accordance with the changes."
         - label: "3. Review Code in accordance with the changes."
-        - label: "4. Review test cases in accordance with the changes."
+        - label: "4. Review HLR-Based test cases in accordance with the changes."
+        - label: "5. Review LLR-Based test cases in accordance with the changes."
