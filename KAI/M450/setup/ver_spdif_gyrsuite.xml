@@ -1,0 +1,15 @@
+<entry-gyrsuite>
+    <id>436</id>
+    <filename>gyrsuite.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <sel>
+            <use>1</use>
+            <def-sen>0</def-sen>
+        </sel>
+    </data>
+</entry-gyrsuite>

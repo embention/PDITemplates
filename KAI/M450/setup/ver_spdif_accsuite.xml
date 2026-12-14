@@ -1,0 +1,15 @@
+<entry-accsuite>
+    <id>435</id>
+    <filename>accsuite.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <sel>
+            <use>1</use>
+            <def-sen>0</def-sen>
+        </sel>
+    </data>
+</entry-accsuite>

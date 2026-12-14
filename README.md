@@ -65,6 +65,7 @@ In the example above `1xVeronte` is the **product** particle of the tag, right n
 
 - 1xVeronte
 - 4xVeronte
+- KAI
 - Cex
 - VmcBrushless
 - VmcStepper

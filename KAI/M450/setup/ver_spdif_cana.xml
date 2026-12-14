@@ -1,0 +1,13 @@
+<entry-cana>
+    <id>34</id>
+    <filename>cana.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <baudrate>1000000</baudrate>
+        <rx/>
+    </data>
+</entry-cana>

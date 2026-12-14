@@ -1,0 +1,17 @@
+<entry-sci>
+    <id>81</id>
+    <filename>sci.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <str-tunarray-element>
+            <baudrate>115200</baudrate>
+            <length>0</length>
+            <parity>4</parity>
+            <stop>0</stop>
+        </str-tunarray-element>
+    </data>
+</entry-sci>

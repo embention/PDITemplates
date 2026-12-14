@@ -1,0 +1,13 @@
+<entry-cantm-p3>
+    <id>443</id>
+    <filename>cantmp3.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <data-fcan-producer-tx-ini/>
+        <data-fcan-producer-tx/>
+    </data>
+</entry-cantm-p3>

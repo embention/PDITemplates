@@ -1,0 +1,19 @@
+<entry-formation>
+    <id>388</id>
+    <filename>formation.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <min_separation>0.0</min_separation>
+        <separation_accel>0.0</separation_accel>
+        <member_timeout>0.0</member_timeout>
+        <state_period>0.0</state_period>
+        <reference_period>0.0</reference_period>
+        <reference_timeout>0.0</reference_timeout>
+        <members/>
+        <shapes/>
+    </data>
+</entry-formation>

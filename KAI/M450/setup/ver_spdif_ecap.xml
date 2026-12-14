@@ -1,0 +1,31 @@
+<entry-ecap>
+    <id>101</id>
+    <filename>ecap.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <str-tunarray-element>
+            <enable>1</enable>
+            <edge-mode>0</edge-mode>
+            <mode>0</mode>
+        </str-tunarray-element>
+        <str-tunarray-element>
+            <enable>1</enable>
+            <edge-mode>0</edge-mode>
+            <mode>0</mode>
+        </str-tunarray-element>
+        <str-tunarray-element>
+            <enable>1</enable>
+            <edge-mode>0</edge-mode>
+            <mode>0</mode>
+        </str-tunarray-element>
+        <str-tunarray-element>
+            <enable>1</enable>
+            <edge-mode>0</edge-mode>
+            <mode>0</mode>
+        </str-tunarray-element>
+    </data>
+</entry-ecap>

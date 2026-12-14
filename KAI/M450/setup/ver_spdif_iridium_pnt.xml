@@ -1,0 +1,21 @@
+<entry-iridium-pnt>
+    <id>115</id>
+    <filename>iridium_pnt.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <is_enabled>1</is_enabled>
+        <clock_model>1.0E-8</clock_model>
+        <kalman_mode>1</kalman_mode>
+        <dyn_model>
+            <vtc>5.0</vtc>
+            <htc>300.0</htc>
+            <vvstd>0.5</vvstd>
+            <hvstd>15.0</hvstd>
+        </dyn_model>
+        <gpio_id>0</gpio_id>
+    </data>
+</entry-iridium-pnt>

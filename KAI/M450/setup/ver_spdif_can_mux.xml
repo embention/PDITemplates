@@ -1,0 +1,19 @@
+<entry-can_mux>
+    <id>169</id>
+    <filename>can_mux.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <can_a>
+            <shared>0</shared>
+            <mon_tx_en>0</mon_tx_en>
+        </can_a>
+        <can_b>
+            <shared>0</shared>
+            <mon_tx_en>0</mon_tx_en>
+        </can_b>
+    </data>
+</entry-can_mux>

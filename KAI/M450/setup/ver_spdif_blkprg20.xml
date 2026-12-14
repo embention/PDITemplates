@@ -1,0 +1,18 @@
+<entry-blkprg20>
+    <id>620</id>
+    <filename>blkprg20.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <meta>
+            <title/>
+            <comments/>
+        </meta>
+        <mask>0</mask>
+        <slot>0</slot>
+        <blocks/>
+    </data>
+</entry-blkprg20>

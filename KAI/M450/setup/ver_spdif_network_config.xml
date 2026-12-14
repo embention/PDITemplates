@@ -1,0 +1,19 @@
+<entry-network-config>
+    <id>394</id>
+    <filename>network_config.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <port_stg>52000</port_stg>
+        <ip_address>0</ip_address>
+        <net_mask>4278190080</net_mask>
+        <gateway>0</gateway>
+        <dns_ip>134744072</dns_ip>
+        <en_dhcp>0</en_dhcp>
+        <static_routes/>
+        <pub_routes/>
+    </data>
+</entry-network-config>
