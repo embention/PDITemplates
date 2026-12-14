@@ -1,0 +1,22 @@
+<entry-cantm-c1>
+    <id>39</id>
+    <filename>cantmc1.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <data-fcan-consumer-rx>
+            <str-tunarray-element>
+                <id>
+                    <ext>1</ext>
+                    <id>589826</id>
+                </id>
+                <msgid>4</msgid>
+                <bitid>10</bitid>
+                <type>2</type>
+            </str-tunarray-element>
+        </data-fcan-consumer-rx>
+    </data>
+</entry-cantm-c1>

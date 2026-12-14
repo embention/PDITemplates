@@ -1,0 +1,33 @@
+<entry-meta-channel>
+    <id>131</id>
+    <filename>mchannel.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <map>
+            <str-tunarray-element str-tunarray-key="0">
+                <data>
+                    <string>Pitching</string>
+                </data>
+            </str-tunarray-element>
+            <str-tunarray-element str-tunarray-key="1">
+                <data>
+                    <string>Thusting</string>
+                </data>
+            </str-tunarray-element>
+            <str-tunarray-element str-tunarray-key="2">
+                <data>
+                    <string>Rolling</string>
+                </data>
+            </str-tunarray-element>
+            <str-tunarray-element str-tunarray-key="3">
+                <data>
+                    <string>Yawing</string>
+                </data>
+            </str-tunarray-element>
+        </map>
+    </data>
+</entry-meta-channel>

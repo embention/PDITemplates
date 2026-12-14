@@ -1,0 +1,13 @@
+<entry-cantm-p4>
+    <id>445</id>
+    <filename>cantmp4.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <data-fcan-producer-tx-ini/>
+        <data-fcan-producer-tx/>
+    </data>
+</entry-cantm-p4>

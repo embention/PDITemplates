@@ -1,0 +1,14 @@
+<entry-nmea>
+    <id>293</id>
+    <filename>nmea.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <timeout>2.0</timeout>
+        <herror>5.0</herror>
+        <verror>5.0</verror>
+    </data>
+</entry-nmea>

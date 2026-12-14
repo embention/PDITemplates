@@ -1,0 +1,12 @@
+<entry-cybersec>
+    <id>48</id>
+    <filename>cybersec.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <zero-trace-mode>0</zero-trace-mode>
+    </data>
+</entry-cybersec>

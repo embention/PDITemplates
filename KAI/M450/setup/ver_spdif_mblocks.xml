@@ -1,0 +1,16 @@
+<entry-mblocks>
+    <id>174</id>
+    <filename>mblocks.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <snap-settings>
+            <snap>0</snap>
+            <width>20</width>
+            <height>20</height>
+        </snap-settings>
+    </data>
+</entry-mblocks>

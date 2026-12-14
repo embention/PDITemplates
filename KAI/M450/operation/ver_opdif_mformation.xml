@@ -1,0 +1,17 @@
+<entry-meta-formation>
+    <id>151</id>
+    <filename>mformation.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <fleets>
+            <map/>
+        </fleets>
+        <shapes>
+            <map/>
+        </shapes>
+    </data>
+</entry-meta-formation>

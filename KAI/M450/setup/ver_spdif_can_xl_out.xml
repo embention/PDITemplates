@@ -1,0 +1,27 @@
+<entry-can_xl-out>
+    <id>44</id>
+    <filename>can_xl_out.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <str-tunarray-element>
+            <port>1</port>
+            <uvar>2000</uvar>
+        </str-tunarray-element>
+        <str-tunarray-element>
+            <port>1</port>
+            <uvar>2000</uvar>
+        </str-tunarray-element>
+        <str-tunarray-element>
+            <port>1</port>
+            <uvar>2000</uvar>
+        </str-tunarray-element>
+        <str-tunarray-element>
+            <port>1</port>
+            <uvar>2000</uvar>
+        </str-tunarray-element>
+    </data>
+</entry-can_xl-out>

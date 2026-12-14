@@ -1,0 +1,12 @@
+<entry-cantm-c3>
+    <id>444</id>
+    <filename>cantmc3.bin</filename>
+    <version>
+        <major>10</major>
+        <minor>2</minor>
+        <revision>4</revision>
+    </version>
+    <data>
+        <data-fcan-consumer-rx/>
+    </data>
+</entry-cantm-c3>
